@@ -23,4 +23,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://paynudge-umber.vercel.app/sitemap.xml
+Sitemap: https://paynudgeio.vercel.app/sitemap.xml
