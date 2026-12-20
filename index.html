@@ -61,6 +61,62 @@
         }
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is PayNudge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PayNudge is a web app that tracks invoices you have already sent and automatically emails clients payment reminders before and after the due date until the invoice is paid. It is not a full invoicing or accounting app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do automatic invoice payment reminders work in PayNudge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You add an invoice with its due date and choose how you get paid. PayNudge can send one optional heads-up before the due date and up to three escalating reminders after it (polite, firm, final). Each step has its own day offset and editable subject and body. Reminders stop when the invoice is marked paid."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which payment methods can PayNudge reminders include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stripe (using a Payment Link from your own Stripe account), UPI, bank transfer and a QR code. You can turn on several at once, and each one appears in its own block in the reminder email."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does PayNudge handle partial payments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can record one or more payments against an invoice. Reminder emails then quote the remaining balance, not the original total."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does PayNudge hold my money or my Stripe API key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. You paste your own Stripe Payment Link, so payments go straight to your Stripe account. PayNudge does not hold your Stripe key or touch the money."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does PayNudge cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PayNudge is free during the current beta. Paid plans (Pro and Agency) are shown but cannot be purchased yet."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

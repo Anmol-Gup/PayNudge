@@ -19,6 +19,18 @@ Freelancers, contractors, and small agencies who already invoice clients through
 
 Free during the current beta. Paid plans (Pro, Agency) are displayed but not yet available for purchase.
 
+## Frequently asked questions
+
+- Does PayNudge hold money or a Stripe API key? No. Users paste their own Stripe Payment Link, so payments go straight to their own Stripe account.
+- Do reminders reflect partial payments? Yes. After a partial payment, reminders quote the remaining balance.
+- Which payment methods can a reminder show? Stripe, UPI, bank transfer and a QR code, in any combination.
+- What does it cost? Free during the beta.
+
+## Guides
+
+- Invoice payment reminder email templates: https://paynudgeio.vercel.app/guides/invoice-payment-reminder-email-template.html
+- How to chase a late-paying client politely: https://paynudgeio.vercel.app/guides/how-to-chase-a-late-paying-client.html
+
 ## Links
 
 - Homepage: https://paynudgeio.vercel.app/
