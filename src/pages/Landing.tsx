@@ -64,6 +64,33 @@ const PREVIEW_INVOICES = [
   { client: 'Delta Labs', amount: '₹9,500', status: 'partially_paid' as const, meta: '₹4,500 remaining' },
 ]
 
+const FAQS = [
+  {
+    q: 'What is PayNudge?',
+    a: 'PayNudge is a web app that tracks invoices you have already sent and automatically emails clients payment reminders before and after the due date until the invoice is paid. It is not a full invoicing or accounting app.',
+  },
+  {
+    q: 'How do automatic invoice payment reminders work in PayNudge?',
+    a: 'You add an invoice with its due date and choose how you get paid. PayNudge can send one optional heads-up before the due date and up to three escalating reminders after it (polite, firm, final). Each step has its own day offset and editable subject and body. Reminders stop when the invoice is marked paid.',
+  },
+  {
+    q: 'Which payment methods can PayNudge reminders include?',
+    a: 'Stripe (using a Payment Link from your own Stripe account), UPI, bank transfer and a QR code. You can turn on several at once, and each one appears in its own block in the reminder email.',
+  },
+  {
+    q: 'Does PayNudge handle partial payments?',
+    a: 'Yes. You can record one or more payments against an invoice. Reminder emails then quote the remaining balance, not the original total.',
+  },
+  {
+    q: 'Does PayNudge hold my money or my Stripe API key?',
+    a: 'No. You paste your own Stripe Payment Link, so payments go straight to your Stripe account. PayNudge does not hold your Stripe key or touch the money.',
+  },
+  {
+    q: 'How much does PayNudge cost?',
+    a: 'PayNudge is free during the current beta. Paid plans (Pro and Agency) are shown but cannot be purchased yet.',
+  },
+]
+
 const STATUS_TONE = {
   overdue: 'amber',
   sent: 'blue',
@@ -321,6 +348,26 @@ export function Landing() {
           </div>
         </section>
 
+        {/* FAQ */}
+        <section id="faq" className="border-t border-slate-100 py-16">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+            <h2 className="text-center text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
+              Frequently asked questions
+            </h2>
+            <dl className="mt-8 space-y-6">
+              {FAQS.map((item) => (
+                <div key={item.q}>
+                  <dt className="text-base font-semibold text-slate-900">{item.q}</dt>
+                  <dd className="mt-1 text-sm text-slate-600">{item.a}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-8 text-center text-sm text-slate-500">
+              More answers in our <a href="/guides" className="font-medium text-brand-700 hover:underline">guides to chasing late invoices</a>.
+            </p>
+          </div>
+        </section>
+
         {/* Early beta */}
         <section id="beta" className="border-t border-slate-100 py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -367,6 +414,12 @@ export function Landing() {
 
       <footer className="border-t border-slate-100 py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 text-center text-sm text-slate-400 sm:px-6">
+          <nav aria-label="Guides" className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+            <a href="/guides" className="text-slate-500 hover:text-slate-700">Guides</a>
+            <a href="/guides/invoice-payment-reminder-email-template" className="text-slate-500 hover:text-slate-700">Reminder email templates</a>
+            <a href="/guides/how-to-chase-a-late-paying-client" className="text-slate-500 hover:text-slate-700">Chasing late payments</a>
+            <a href="#faq" className="text-slate-500 hover:text-slate-700">FAQ</a>
+          </nav>
           <span>© {new Date().getFullYear()} PayNudge</span>
           <span>
             For enquiries, contact us:{' '}

@@ -55,10 +55,45 @@
           "priceCurrency": "USD",
           "description": "Free during beta"
         },
-        "author": {
-          "@type": "Organization",
-          "name": "AG Enterprises and Technologies"
-        }
+        "author": { "@id": "https://paynudgeio.vercel.app/#organization" },
+        "publisher": { "@id": "https://paynudgeio.vercel.app/#organization" }
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://paynudgeio.vercel.app/#organization",
+            "name": "PayNudge",
+            "url": "https://paynudgeio.vercel.app/",
+            "description": "PayNudge is an invoice reminder tool for freelancers and small agencies in India and abroad.",
+            "email": "contact.agbusinesssolutions@gmail.com",
+            "telephone": "+917317482162",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "telephone": "+917317482162",
+              "email": "contact.agbusinesssolutions@gmail.com",
+              "availableLanguage": "English"
+            },
+            "areaServed": ["India", "Worldwide"],
+            "sameAs": [
+              "https://www.producthunt.com/products/paynudge-5",
+              "https://launchon.it/products/paynudge"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://paynudgeio.vercel.app/#website",
+            "url": "https://paynudgeio.vercel.app/",
+            "name": "PayNudge",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://paynudgeio.vercel.app/#organization" }
+          }
+        ]
       }
     </script>
     <script type="application/ld+json">

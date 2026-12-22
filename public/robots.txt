@@ -1,26 +1,27 @@
+# Public pages: home, signup, guides. Private app and account pages are blocked.
 User-agent: *
-Allow: /
-
-# AI crawlers — explicitly welcomed
-User-agent: GPTBot
-Allow: /
-
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
+User-agent: GPTBot
 User-agent: PerplexityBot
-Allow: /
-
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
 User-agent: CCBot
 Allow: /
+Disallow: /login
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /dashboard
+Disallow: /invoices
+Disallow: /clients
+Disallow: /reminders
+Disallow: /billing
+Disallow: /email-settings
+Disallow: /payment-settings
+Disallow: /stripe-webhook
+Disallow: /api/
 
 Sitemap: https://paynudgeio.vercel.app/sitemap.xml
